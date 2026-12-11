@@ -1,0 +1,58 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+env.yaml
+
+# Generated machine learning artifacts
+artifact/
+artifacts/
+saved_models/
+saved_models_backup*/
+*.pkl
+*.npy
+*.joblib
+
+# Generated logs
+logs/
+*.log
+
+# Datasets and generated CSV files
+*.csv
+
+# Generated prediction reports
+prediction_results.html
+mixed_prediction_results.html
+
+# IDE settings
+.vscode/
+.idea/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+deployment-steps.txt
