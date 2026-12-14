@@ -659,14 +659,6 @@ The improvements introduced in this implementation emphasize the importance of d
 
 Although further model optimization, independent validation and production deployment are required, the current implementation successfully demonstrates a functional end-to-end machine learning application and provides a strong foundation for future enhancements.
 
-## Acknowledgements
-
-This project is an extended and customized implementation of an existing Sensor Fault Detection repository.
-
-- **Original Repository:** [Sensor-Fault-Detection](https://github.com/sethusaim/Sensor-Fault-Detection)
-- **Dataset:** [APS Failure at Scania Trucks — UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks)
-
-Credit for the original architecture and initial implementation belongs to the original repository contributors. The modifications focus on improving data quality, evaluation reliability, local execution and application functionality.
 
 ## Author
 
